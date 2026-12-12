@@ -1,0 +1,337 @@
+{
+  "amendment": {
+    "config_floor_minutes_15": true,
+    "default_majority_time": "weeks{2}",
+    "post_fix_ratio": [
+      67,
+      100
+    ],
+    "pre_fix_ratio": [
+      204,
+      256
+    ]
+  },
+  "anchors": [
+    {
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 27,
+      "name": "shouldCloseLedger"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 106,
+      "name": "checkConsensusReached"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.cpp",
+      "line": 177,
+      "name": "checkConsensus"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 698,
+      "name": "startRoundInternal"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1169,
+      "name": "phaseOpen"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1367,
+      "name": "phaseEstablish"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1435,
+      "name": "closeLedger"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1493,
+      "name": "updateOurPositions"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1689,
+      "name": "haveConsensus"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1244,
+      "name": "shouldPause"
+    },
+    {
+      "file": "src/xrpld/consensus/Consensus.h",
+      "line": 1484,
+      "name": "participantsNeeded"
+    },
+    {
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 279,
+      "name": "DisputedTx::updateVote"
+    },
+    {
+      "file": "src/xrpld/consensus/DisputedTx.h",
+      "line": 88,
+      "name": "DisputedTx::stalled"
+    },
+    {
+      "file": "src/xrpld/consensus/LedgerTiming.h",
+      "line": 80,
+      "name": "getNextLedgerTimeResolution"
+    },
+    {
+      "file": "src/xrpld/consensus/LedgerTiming.h",
+      "line": 133,
+      "name": "roundCloseTime"
+    },
+    {
+      "file": "src/xrpld/consensus/LedgerTiming.h",
+      "line": 156,
+      "name": "effCloseTime"
+    },
+    {
+      "file": "src/xrpld/consensus/Validations.h",
+      "line": 149,
+      "name": "isCurrent (validation)"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/ValidatorList.cpp",
+      "line": 1845,
+      "name": "ValidatorList::calculateQuorum"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+      "line": 326,
+      "name": "AmendmentSet::computeThreshold"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+      "line": 360,
+      "name": "AmendmentSet::passes"
+    },
+    {
+      "file": "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+      "line": 847,
+      "name": "AmendmentTableImpl::doVoting"
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "line": 70,
+      "name": "VotableValue::getVotes"
+    },
+    {
+      "file": "src/xrpld/app/misc/FeeVoteImpl.cpp",
+      "line": 196,
+      "name": "FeeVoteImpl::doVoting"
+    },
+    {
+      "file": "src/xrpld/app/consensus/RCLConsensus.cpp",
+      "line": 319,
+      "name": "Adaptor::onClose"
+    },
+    {
+      "file": "src/xrpld/app/consensus/RCLConsensus.cpp",
+      "line": 443,
+      "name": "Adaptor::onAccept"
+    },
+    {
+      "file": "src/xrpld/consensus/ConsensusParms.h",
+      "line": 173,
+      "name": "getNeededWeight"
+    }
+  ],
+  "avalanche_cutoffs": {
+    "init": {
+      "consensus_pct": 50,
+      "next": "mid",
+      "time_pct": 0
+    },
+    "late": {
+      "consensus_pct": 70,
+      "next": "stuck",
+      "time_pct": 85
+    },
+    "mid": {
+      "consensus_pct": 65,
+      "next": "late",
+      "time_pct": 50
+    },
+    "stuck": {
+      "consensus_pct": 95,
+      "next": "stuck",
+      "time_pct": 200
+    }
+  },
+  "close_time": {
+    "decrease_every": 1,
+    "default_index": 2,
+    "genesis_index": 0,
+    "increase_every": 8,
+    "resolutions_s": [
+      10,
+      20,
+      30,
+      60,
+      90,
+      120
+    ]
+  },
+  "consensus_parms": {
+    "avCT_CONSENSUS_PCT": {
+      "unit": "count",
+      "value": 75
+    },
+    "avMIN_CONSENSUS_TIME": {
+      "unit": "seconds",
+      "value": 5
+    },
+    "avMIN_ROUNDS": {
+      "unit": "count",
+      "value": 2
+    },
+    "avSTALLED_ROUNDS": {
+      "unit": "count",
+      "value": 4
+    },
+    "ledgerABANDON_CONSENSUS": {
+      "unit": "seconds",
+      "value": 120
+    },
+    "ledgerABANDON_CONSENSUS_FACTOR": {
+      "unit": "count",
+      "value": 10
+    },
+    "ledgerGRANULARITY": {
+      "unit": "seconds",
+      "value": 1
+    },
+    "ledgerIDLE_INTERVAL": {
+      "unit": "seconds",
+      "value": 15
+    },
+    "ledgerMAX_CONSENSUS": {
+      "unit": "seconds",
+      "value": 15
+    },
+    "ledgerMIN_CLOSE": {
+      "unit": "seconds",
+      "value": 2
+    },
+    "ledgerMIN_CONSENSUS": {
+      "unit": "milliseconds",
+      "value": 1950
+    },
+    "minCONSENSUS_PCT": {
+      "unit": "count",
+      "value": 67
+    },
+    "proposeFRESHNESS": {
+      "unit": "seconds",
+      "value": 20
+    },
+    "proposeINTERVAL": {
+      "unit": "seconds",
+      "value": 12
+    },
+    "validationVALID_EARLY": {
+      "unit": "minutes",
+      "value": 3
+    },
+    "validationVALID_LOCAL": {
+      "unit": "minutes",
+      "value": 3
+    },
+    "validationVALID_WALL": {
+      "unit": "minutes",
+      "value": 5
+    }
+  },
+  "enums": {
+    "ConsensusMode": [
+      "proposing",
+      "observing",
+      "wrongLedger",
+      "switchedLedger"
+    ],
+    "ConsensusPhase": [
+      "open",
+      "establish",
+      "accepted"
+    ],
+    "ConsensusState": [
+      "No",
+      "MovedOn",
+      "Expired",
+      "Yes"
+    ],
+    "ValStatus": [
+      "current",
+      "stale",
+      "badSeq",
+      "multiple",
+      "conflicting"
+    ]
+  },
+  "files": [
+    "src/xrpld/consensus/ConsensusParms.h",
+    "src/xrpld/consensus/ConsensusTypes.h",
+    "src/xrpld/consensus/Consensus.h",
+    "src/xrpld/consensus/Consensus.cpp",
+    "src/xrpld/consensus/DisputedTx.h",
+    "src/xrpld/consensus/LedgerTiming.h",
+    "src/xrpld/consensus/Validations.h",
+    "src/xrpld/consensus/ConsensusProposal.h",
+    "src/xrpld/app/consensus/RCLConsensus.h",
+    "src/xrpld/app/consensus/RCLConsensus.cpp",
+    "src/xrpld/app/misc/detail/ValidatorList.cpp",
+    "src/xrpld/app/misc/detail/AmendmentTable.cpp",
+    "src/xrpld/app/misc/FeeVoteImpl.cpp",
+    "src/xrpld/app/ledger/Ledger.h",
+    "src/xrpld/app/ledger/Ledger.cpp",
+    "include/xrpl/protocol/SystemParameters.h",
+    "src/xrpld/core/Config.h",
+    "src/xrpld/core/detail/Config.cpp"
+  ],
+  "flag_ledger_interval": 256,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "proposal_methods": [
+    "bowOut",
+    "changePosition",
+    "closeTime",
+    "isBowOut",
+    "isStale",
+    "nodeID",
+    "position"
+  ],
+  "validation_parms": {
+    "validationCURRENT_EARLY": {
+      "unit": "minutes",
+      "value": 3
+    },
+    "validationCURRENT_LOCAL": {
+      "unit": "minutes",
+      "value": 3
+    },
+    "validationCURRENT_WALL": {
+      "unit": "minutes",
+      "value": 5
+    },
+    "validationFRESHNESS": {
+      "unit": "seconds",
+      "value": 20
+    },
+    "validationSET_EXPIRES": {
+      "unit": "minutes",
+      "value": 10
+    }
+  },
+  "validation_quorum": {
+    "effective_coeff": 0.67,
+    "floor_coeff": 0.6,
+    "minimum_quorum_override": true,
+    "publisher_unavailable_disables": true
+  }
+}

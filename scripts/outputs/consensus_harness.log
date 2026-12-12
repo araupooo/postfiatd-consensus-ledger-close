@@ -1,0 +1,219 @@
+case 001 should-close-0: PASS got=True want=True sha256=85caa5f924f702f536f450a6aa62dbd417d1d122f84d3ed08b90323308d4e511
+case 002 should-close-1: PASS got=False want=False sha256=18a93d95ee4b7134609e362c676a86fd85c47515cb635efa93e69c7b97eaf56f
+case 003 should-close-2: PASS got=False want=False sha256=a4a8ff32ca63168995f2d2f844cdb0f345233936c21f6d0fa72fcd1268448a97
+case 004 should-close-3: PASS got=True want=True sha256=616c82e1b7fd862879ee95fb96f8c04df12770f17a7af1f5e52343f76ccfa873
+case 005 should-close-4: PASS got=False want=False sha256=05129e59a49de48d469d3cacd71c7fcffedcb7c278089879f99f4ed407103eb2
+case 006 should-close-5: PASS got=True want=True sha256=577417bbe8f9705da002ced06ac6f73b78db9764763cb56fdd97a9778c53a7d7
+case 007 should-close-6: PASS got=False want=False sha256=362219f4594b6e0f7403dffc57e67faaeb876a25fec1dfe545f96cc9ccf6e6d3
+case 008 should-close-7: PASS got=True want=True sha256=7b53947bd335ca281d878161e3802cc71b2ed2ca65772d0818ee9be7559a1ced
+case 009 should-close-8: PASS got=True want=True sha256=9ba74746077fcc9af1e91f3e3c9126bf4dae17b2595f135ce543b3c1d0b7e433
+case 010 should-close-9: PASS got=True want=True sha256=1347f23ca9e34e8d97f09228aa06911d1674861f482e4252f07ed7f58909c57e
+case 011 should-close-10: PASS got=False want=False sha256=b3928fbd239c36faa6d2136740e3258cddf88b46342772d805919dc69b660e6d
+case 012 should-close-11: PASS got=True want=True sha256=39e25c33b9c70fda90cf724e58a548c2add95978878589864633fa8bcaf419fd
+case 013 should-close-12: PASS got=True want=True sha256=b977dc06c85114cded8a96bfb7db34fcde02bc6f5f6718d44de28ba6efff37f2
+case 014 should-close-13: PASS got=True want=True sha256=eeaefec0f9e9651d3e0187f067f171c35486f4b76130d457e9649b7857c305ce
+case 015 should-close-14: PASS got=False want=False sha256=ec01e3b69497ed370d0cdac36cb03416f915825cf68ec8ba37348019e16965e7
+case 016 should-close-15: PASS got=True want=True sha256=2b8445ade736206e7cee59608291c884ed25f6b37fd0605df5dba794e5897071
+case 017 check-consensus-0: PASS got='No' want='No' sha256=d74a2828a542876d37af4fbc1e1016ddf8a08674b7dd195abe3072cbff080457
+case 018 check-consensus-1: PASS got='Yes' want='Yes' sha256=8527c82268248c689732f2f424687b15bf7dd89bcda6aa47d0d83bc282f3f814
+case 019 check-consensus-2: PASS got='No' want='No' sha256=230313a491d8d5bc9862e279f4acaa85bbd0df3ac06f614107025cba5bf4364c
+case 020 check-consensus-3: PASS got='No' want='No' sha256=4bf4ae540e1b72a1627a89fa826faa3a90167c65479a11eb0465f576ad561cdc
+case 021 check-consensus-4: PASS got='No' want='No' sha256=0c6a34055457c3dafdad86f774901907d9573d0cc761c832ca0c8352e94051d4
+case 022 check-consensus-5: PASS got='Yes' want='Yes' sha256=44b458ed80c6004503f3e15633e0a483e7ca8ace6adb160c1fcf4602851c4da6
+case 023 check-consensus-6: PASS got='Yes' want='Yes' sha256=80b85ef08b949b2c60729441f8f5b8cd2b3c0dd043e2dc2ba1c6cc0a6657786f
+case 024 check-consensus-7: PASS got='No' want='No' sha256=a50f05026ed9ea7be0a0a33bd60267642b7e790e09023a8c4d6e034288d0f75b
+case 025 check-consensus-8: PASS got='MovedOn' want='MovedOn' sha256=c0757edec4efc894664f7703d63b02614a0281b6180d47c0f410946e916195d5
+case 026 check-consensus-9: PASS got='No' want='No' sha256=124351a1acfb9b52350820502b34fdcc27db377c61e44d0bcb32708561a28264
+case 027 check-consensus-10: PASS got='No' want='No' sha256=0ea5c9ca7b6232cc74d7d69cb7fa2b832d546564280b4eb5bea2645bc11b4b7b
+case 028 check-consensus-11: PASS got='Yes' want='Yes' sha256=dfb3ac97403053d95a45727902d08b1eb974090027c1bb302c6256590fccaedf
+case 029 check-consensus-12: PASS got='Yes' want='Yes' sha256=48924017a4538cbba904c3b13852c240dbf4288cf372024555417e940883ead2
+case 030 check-consensus-13: PASS got='No' want='No' sha256=a91494ee3f8fd9067d50c19de167cc894c77f3cd0c37e9283d7bd2cc46b28f7d
+case 031 check-consensus-14: PASS got='Yes' want='Yes' sha256=f6f51b393e6aab05373a2eccacdc9f82aac863f500d8b170137427af6221971c
+case 032 check-consensus-15: PASS got='Expired' want='Expired' sha256=0bde8efb21eb40fc7fa2588b80b7fef9d0bdbf809338ebf894e210137e0921bc
+case 033 check-consensus-16: PASS got='No' want='No' sha256=8e2e57bc31cfa920933d22c1397c4b1b4b8901c9b9f874f66fb1858b48709ed0
+case 034 check-consensus-17: PASS got='Expired' want='Expired' sha256=88dfdee1d8e77306b10c493fdf55f429ff5bd939f243add453c987c00ef32c2f
+case 035 check-consensus-18: PASS got='Expired' want='Expired' sha256=62814524fb6df0ff9ad1a3e4cc97398830dcc8cdefcd8ceadf2d3f7a30c2f8c1
+case 036 check-consensus-19: PASS got='No' want='No' sha256=24711ea43a96c706d84b9e11c8a53ee270549e74b997a171c17a85526ff04c2e
+case 037 avalanche-0: PASS got=(50, None) want=(50, None) sha256=b4f7cc324cd4c243873d22ba6ac2bf3887bc97409003be25b00e79031c136b10
+case 038 avalanche-1: PASS got=(50, None) want=(50, None) sha256=e4463954a68b8cccdd6ce9d5b67b80823cb10b64c937863b652edbb0ac88b094
+case 039 avalanche-2: PASS got=(50, None) want=(50, None) sha256=7589db31d5eac856dba5b11d54377780643f951eb59843dcf81708264472a243
+case 040 avalanche-3: PASS got=(65, 'mid') want=(65, 'mid') sha256=fe0cc84b3f11a9762d99957e3c21f2da5539dedf963352aefc0012e15a062d61
+case 041 avalanche-4: PASS got=(65, 'mid') want=(65, 'mid') sha256=cc8789bbf04aa60693fb8889f8b0ca5a2fbdb2afaac76655c64421c77bdca54c
+case 042 avalanche-5: PASS got=(65, None) want=(65, None) sha256=c940fc494e0e559fde33ed349a8444ab940c6bcadc86b862a5a7d8a5a229c3d5
+case 043 avalanche-6: PASS got=(70, 'late') want=(70, 'late') sha256=63d1b1ad47afb4a14f9e49149e621d677c45ebd867016263b0d7dc1f2df64acb
+case 044 avalanche-7: PASS got=(70, None) want=(70, None) sha256=f2c00b75fb2d35b77b03f770963b9427995dd5dace0cb99830be23c8afebcf20
+case 045 avalanche-8: PASS got=(95, 'stuck') want=(95, 'stuck') sha256=b7a154220bed63d8aa811bcd950a52b31d78233eb2e1fcfedb6789234807103f
+case 046 avalanche-9: PASS got=(95, None) want=(95, None) sha256=41649854cd9e1f9dc763c7ed08903700fc8f7ffdbc962cc4cffabf1bd073501c
+case 047 avalanche-10: PASS got=(65, 'mid') want=(65, 'mid') sha256=9a0301bc2c2cecb8489ac5844c2963cebc38fcf7f50bdbcf7552cb4648ee3f15
+case 048 dispute-init-exact50: PASS got=(False, False) want=(False, False) sha256=ab2ca6b0513cba7d3bf4b93af98e3fc7d6e376549600c14d0bb520f2ce754f5b
+case 049 dispute-init-yes: PASS got=(True, True) want=(True, True) sha256=94e401eb883af8fdc9c1a7db70c9d3f3f7843b76f503b0271e7ece1b69cf58f3
+case 050 dispute-unanimous-yes: PASS got=(True, False) want=(True, False) sha256=85ce5d03462d4e35d39cb7b4ec272c668d63ebecc60090d8251795987aeafb56
+case 051 dispute-unanimous-no: PASS got=(False, False) want=(False, False) sha256=89bbcc1a2e139ae309cf88a60ae30c03b75fc8e9a1086f3b31e60518961b1723
+case 052 dispute-exact-threshold: PASS got=(True, False) want=(True, False) sha256=ef27548a6342479205d0cf4aa09b1ec9df1e6d92016542ca968766ffe6ff941c
+case 053 dispute-weight50: PASS got=(False, False) want=(False, False) sha256=98327d0aa816ed95e977f7537cf11f47e71d915b844355e198cae0e91e9e95f9
+case 054 dispute-weight51: PASS got=(True, True) want=(True, True) sha256=f400cc6d752f0d2705888b5d40423a97d0fecb4bd04a6da4f790bd7846c29fe4
+case 055 dispute-observing-tie: PASS got=(False, True) want=(False, True) sha256=7969941918a4960dd6cd162e51b767ddf5708e3ba450624e4f1501d66424f080
+case 056 dispute-observing-yes: PASS got=(True, True) want=(True, True) sha256=f42cb90cd41957b0dc94b6df0c64c3639d67f9c68d3ffb80c6e2a898547250dc
+case 057 dispute-stuck95: PASS got=(True, False) want=(True, False) sha256=086d7ab00fd9b6bc24c5adfb9b0bb1497b27cb52833b87ba951f62635ea5b3f6
+case 058 dispute-stuck-flip: PASS got=(True, False) want=(True, False) sha256=aeef55e8ea31f53606f1cf0a3333dc1f50e531b8e34d2bde6bc872b2769c7222
+case 059 dispute-progression: PASS got=[('init', True), ('mid', True), ('mid', True), ('late', True), ('late', True), ('stuck', False), ('stuck', False)] want=[('init', True), ('mid', True), ('mid', True), ('late', True), ('late', True), ('stuck', False), ('stuck', False)] sha256=9d99a274ff74b91d6a6f458707f1b95b46686eca797f028ec4c0164613c5c6c0
+case 060 dispute-vote-accounting: PASS got=[False, True, (0, 2), (0, 1), (0, 1)] want=[False, True, (0, 2), (0, 1), (0, 1)] sha256=1392b14b01694fac6e41ff53c78ff353ccfcfd10a7af5defddd5a891e363370a
+case 061 stalled-68: PASS got=True want=True sha256=a1271358aa4021dbf490605519c43534fc8c4be096ff742dadb2c95d35cc246f
+case 062 stalled-67-exact: PASS got=False want=False sha256=d67c5b5d280cfb63775bec1565f4c3c29b6528d6342757e58412a90ac6664d01
+case 063 stalled-32: PASS got=True want=True sha256=e69eeab876201715b59262d35dfc3c1c0b8544813b580ab902d012fdb0b6a018
+case 064 stalled-33-exact: PASS got=False want=False sha256=da97617a53f1d1baa7b71e1c5ef224763cb8425b538005ef086a5055614ab7cb
+case 065 stalled-peers-moving: PASS got=True want=True sha256=6c7176d4f1c7fb2c16b18af66a0d514e96b81d8ccfae5d287f5faa06c73fbfad
+case 066 stalled-not-stuck-state: PASS got=False want=False sha256=f3354bbdf64da415d0f77657b691cdcd87cf6a3a39154380da146009d0836760
+case 067 participants-5-70: PASS got=3 want=3 sha256=cb5c9940e76df4186fbdfcf0d3028d81228cfd883d3d7ec7b4e099ece506918c
+case 068 participants-5-75: PASS got=4 want=4 sha256=5ad5082b0d099221429bd9652f8c635b14f5f30e183a71d167e8b5c971781485
+case 069 participants-4-75: PASS got=3 want=3 sha256=441b2a5624572e4bb34ec03f5c3abf8121c357ef208d363e35d417d73cd7febb
+case 070 participants-1-75: PASS got=1 want=1 sha256=7f4306550a7c6330edfebd04e2725f59bcc6b119e81ef75f5370c3b6b97ca7e8
+case 071 participants-0-75: PASS got=1 want=1 sha256=1ef0f30cf1aadf77bc59fb4064dfc2fc9fca405b27e88c8e6b1f22f3e20daee6
+case 072 participants-10-75: PASS got=7 want=7 sha256=ada0658109cb33b45b22402c28abb034c4b738c32a3a40411bf47bc81475c0ae
+case 073 participants-10-50: PASS got=5 want=5 sha256=7243d5ac48f386da3ee93474dcf79944d9c5db22df3d2de343dae34c79d82007
+case 074 participants-3-95: PASS got=3 want=3 sha256=75f17ff47c823746e901916d2b3b2c48b9d3fae8296685b1688d6811d5becd54
+case 075 participants-20-65: PASS got=13 want=13 sha256=65f9eb01b8c19bbd8979fa19e4904453e1b7a53769849735bb014a00ad1ad045
+case 076 participants-7-65: PASS got=4 want=4 sha256=9bba3dda127db98933e780992d5cc47a64764377b55c13cece259356b848e1f9
+case 077 close-time-vote-0: PASS got=(100, True, 'init') want=(100, True, 'init') sha256=fd74492d64fe4c39982e84101601d2a0f104ae09d054d2836e7498a056ef1244
+case 078 close-time-vote-1: PASS got=(100, True, 'init') want=(100, True, 'init') sha256=a54f0f88020e5709a57bd25f739d695532068440b73af4c6c4b1b788f4d9c504
+case 079 close-time-vote-2: PASS got=(100, False, 'init') want=(100, False, 'init') sha256=f064c87ea195a032ccad6fc344b9ab6c9d40453b436ded4ea456ee14b0aa0472
+case 080 close-time-vote-3: PASS got=(110, True, 'init') want=(110, True, 'init') sha256=442aa2f54892c264d30a7b4c79e1f88282f792006985775efa498d107386b05b
+case 081 close-time-vote-4: PASS got=(100, False, 'init') want=(100, False, 'init') sha256=82badf3438c82d50c3837c0d20ada2dc702c38895cb1536580bcda396905b6a0
+case 082 close-time-vote-5: PASS got=(100, True, 'init') want=(100, True, 'init') sha256=acb8f0fa7c5302523519635f625c2b7215655595c17740dd9c8e1af5d1c2b6e0
+case 083 close-time-vote-6: PASS got=(100, False, 'mid') want=(100, False, 'mid') sha256=18898a337f9162d89b882bd6b82ec94112b12151b2634477971e5a492ce3ac19
+case 084 round-10-0: PASS got=0 want=0 sha256=52d91e2118f87e1e39be5ca2385a80bd28bf38249019361ae48ffe3edb86d8dc
+case 085 round-10-1: PASS got=0 want=0 sha256=6b851ce793f1364cf86f4796c7ebdb7075e1a4f6e4034826b934a989dff23e13
+case 086 round-10-4: PASS got=0 want=0 sha256=646ceefd4196084470f83c8049240c4d174138d070466850ff080653efca5474
+case 087 round-10-5: PASS got=10 want=10 sha256=f0814ce200594b9ad4725f5f266473161a3ffafffbb321178ac307d20b821ae9
+case 088 round-10-9: PASS got=10 want=10 sha256=ab5b9c08301e968fb04e921cb803f607102681b1ad2ff9f6329ebcf2a733ad84
+case 089 round-10-10: PASS got=10 want=10 sha256=e4e85ab01a2e0b30b52fdaed29322648a372313e03a91dbea7b47df0e200570d
+case 090 round-10-1000: PASS got=1000 want=1000 sha256=8271f3877a15061bb484914f2a782cbec45f44cdc948fac3d46e5db7bba0242e
+case 091 round-10-12345: PASS got=12350 want=12350 sha256=ee4fa3011c4385438dd938ba595ecb373f70120be6bd29560155ab0d6bef5193
+case 092 round-20-0: PASS got=0 want=0 sha256=2401657a7cf12c039d4bec6a6000da759ddd0ed19f9e7aa9d439d0d20fe247f3
+case 093 round-20-1: PASS got=0 want=0 sha256=23194f1995f31f22f83d014e7d5c62e6b8c8dd08db464b779c88597249344ce2
+case 094 round-20-9: PASS got=0 want=0 sha256=18ce375c5148ee84418457263e237eb43d829eb2718a6c87abb58c774df335bb
+case 095 round-20-10: PASS got=20 want=20 sha256=2e79c17902d0ffa795c016faffe16a0078f408184a0303e88490cf04c3589324
+case 096 round-20-19: PASS got=20 want=20 sha256=885aa4c007365605f977a0a0c60832a82fb429fd826a5222ed4023c1ec3f7f8a
+case 097 round-20-20: PASS got=20 want=20 sha256=d485515aeee1c0a7ce3af3744f99ea843e5534c5b1e64085d92e5df820d2908b
+case 098 round-20-1000: PASS got=1000 want=1000 sha256=6af56f42c96e6fb01dd655cd9d50e6e8be997a3415a926aa6130db88b51a415c
+case 099 round-20-12345: PASS got=12340 want=12340 sha256=91a08bec8722bc9173b9f693e59a2e24c7721403ce896ee73a57f96ba9e38797
+case 100 round-30-0: PASS got=0 want=0 sha256=04f968642e54a8c38af845e37722a806c8f01973be562f194ff833d541833f1b
+case 101 round-30-1: PASS got=0 want=0 sha256=28734d511072abe10c5403eeb446e7fa628c77fd399df29ead1832f6b4888c07
+case 102 round-30-14: PASS got=0 want=0 sha256=98b28832547081dcf5aec71b8cb2f1f1e5d27a95f551aec932da18ce85e0e8f5
+case 103 round-30-15: PASS got=30 want=30 sha256=15514329f987a7ed94863d46fee1f75f2636c3d34b05f678c37d6dad30e7309e
+case 104 round-30-29: PASS got=30 want=30 sha256=0a762d05993d64e2c31ca444d003cca70278dc50abad888cf827a0cfa655a4ea
+case 105 round-30-30: PASS got=30 want=30 sha256=9350d59c2349ee167a93be2a79ea4b694b0e387bdb0364490e55e5c7e931d150
+case 106 round-30-1000: PASS got=990 want=990 sha256=c6595d7e4954745f5f01c3265989b74e7351a5a6743b7fdaf291f523b238cecc
+case 107 round-30-12345: PASS got=12360 want=12360 sha256=e73c0d010eb4cccc046ca87cbbc380cf2c3502f9c6a4860d53509959bf84a423
+case 108 round-60-0: PASS got=0 want=0 sha256=c6a9a39a5b2759041a79f5c038b1a2ce120e554be8556b5f7c80e939291e6822
+case 109 round-60-1: PASS got=0 want=0 sha256=be298d0126832924a082ac3152d3c1f2276330d841a91e52ddcddf878f21769d
+case 110 round-60-29: PASS got=0 want=0 sha256=76c0d1be47793590de0b4e9cecc13a7840edc15f813745271b7b97e9494f521c
+case 111 round-60-30: PASS got=60 want=60 sha256=88a72a0b38072dfdd34d62a459344b05884423b010ac81d7530f52fe2fc2ee82
+case 112 round-60-59: PASS got=60 want=60 sha256=40bd2b347ec68b775b603f6a88e7840e8c94dd918b373383ae3f34aabde8728b
+case 113 round-60-60: PASS got=60 want=60 sha256=530fe6c3ff97931a1e4bcd72258e79ed2d33cb1b76e2053554966dfef405a9b8
+case 114 round-60-1000: PASS got=1020 want=1020 sha256=f11bd73fd67ec71b8077991e2a219ecabd90f734eab28e2db9a07a64f98281be
+case 115 round-60-12345: PASS got=12360 want=12360 sha256=0e5673b31ab5abefe1074e8b90bcd8e2047135b82b6db7278d68bf24ec298464
+case 116 round-90-0: PASS got=0 want=0 sha256=767d74953713b8e52b52c11056ccb4718366e938ae3eb7f4c441c7fec97d3e2b
+case 117 round-90-1: PASS got=0 want=0 sha256=7cce7dd3ca2c6002453ce1415f898e75fc1bc84474a7fe5c45eec541f5b3237b
+case 118 round-90-44: PASS got=0 want=0 sha256=cdb8ecf5cd7cc38e5577ac70f72c8ae2e6e8d1809579f68137590ffac4ab4114
+case 119 round-90-45: PASS got=90 want=90 sha256=874cfa5e59474fa2448fb2374454c1e8094ea1d138532cf6fbced60fc94212f3
+case 120 round-90-89: PASS got=90 want=90 sha256=54106d31e5b78464bf0ce663b4d500fd6ece9c50f72d47227b584e6558b7cfdd
+case 121 round-90-90: PASS got=90 want=90 sha256=0a79de7b0b35bfb3171d73fc01dd5e6d8b89386041734546d8c98d5ca13ec689
+case 122 round-90-1000: PASS got=990 want=990 sha256=ec53b4b8f157d9b1eacdd3d4f9b5a012348b6e8b4bd0cb96e64cb252961627ee
+case 123 round-90-12345: PASS got=12330 want=12330 sha256=3e0c30dd310400b62160d4c060b419578bef5a817bcc517488ca3ace4f053343
+case 124 round-120-0: PASS got=0 want=0 sha256=2cc272b122ea51536ae3e25868c48c64fb07df2775d78f3a2bc2751bef066d26
+case 125 round-120-1: PASS got=0 want=0 sha256=738c832941761c44c53107c6351b750c937d480bb8a6ce0dae78a2c634b70c3e
+case 126 round-120-59: PASS got=0 want=0 sha256=4a9577bae46150ba1a7890b2410b08dd8d91af739c21108bca5e461784de8fbd
+case 127 round-120-60: PASS got=120 want=120 sha256=80d5e73cb087891287975479b940433cdbf4bb16ed8c92be57bd60639a5613a9
+case 128 round-120-119: PASS got=120 want=120 sha256=7d7ccdfca5180cb86d3335e7de541b91c452cd6ac80d5684b63c1093c9154c5b
+case 129 round-120-120: PASS got=120 want=120 sha256=cdf26c6ca0a0071d8b36a8b47db5d1aacb817f7035a52d6fd53e2dd42fce9257
+case 130 round-120-1000: PASS got=960 want=960 sha256=f170fb5f694f0b1059cd4896dec30f6891f3de35aebc911ef86ec03f9d11ec6a
+case 131 round-120-12345: PASS got=12360 want=12360 sha256=392d28696464372ce8ef124d64d094f2090c6c02c644548e88311b0ae3ea3745
+case 132 eff-close-0: PASS got=201 want=201 sha256=cc93c31b985eecbaa980787ec53a72cadf0dc11ed8a2ddf6c696fa656bf45a9b
+case 133 eff-close-1: PASS got=90 want=90 sha256=d4c987bb4f45aac6e91dcbdfcf9eaabc7272545d2cf4e68633ee40827a87bf5a
+case 134 eff-close-2: PASS got=0 want=0 sha256=7db31f2baa53b710707cc308f7395da7ee026269a5fc151352e3087d5eb78e70
+case 135 eff-close-3: PASS got=100 want=100 sha256=07dd03474e84357116bf29dbddd823a2a71fcaf3d9a6fad9731bea57119c8d8c
+case 136 eff-close-4: PASS got=90 want=90 sha256=8ff1ab364cc66c45246357637f372d627d4316fe3a9e56d03c6ace798bd157e4
+case 137 next-res-0: PASS got=20 want=20 sha256=91048f7718fad618d7d44754a3203ba2ebcf5acfec82e35361ef8fb70fdb5a5c
+case 138 next-res-1: PASS got=30 want=30 sha256=2e76dca60ad38e085db447395661ae983cd88d46c501958ca878f862f52222e5
+case 139 next-res-2: PASS got=10 want=10 sha256=10d03fa77105647ea1d2a67fd8abe67d02b95d5816b3493ca2d3976cb30bb846
+case 140 next-res-3: PASS got=60 want=60 sha256=be7d71e9e9d3a2e8f1b5bb55d453186a39940669ade3b9c96196f3520a08a19f
+case 141 next-res-4: PASS got=120 want=120 sha256=3a87fc54cc48cbf04a0856efcd9c9e59a8d666e518c9d7fc1bb99afa9132d3ef
+case 142 next-res-5: PASS got=120 want=120 sha256=7fbe90881781eecb2c480950ec6453e86aa2cfeb45c1c140c2ec9f122eb419a2
+case 143 next-res-6: PASS got=10 want=10 sha256=90a72dbc34867c34873ce041387e246090676a2e90b9c93a6ce887bd6f1d9831
+case 144 next-res-7: PASS got=30 want=30 sha256=f9546e079831330d267141e42cdedea26d2cd47c7cf3aacbf9550729bc4d1b89
+case 145 quorum-0: PASS got=67 want=67 sha256=a14ff53cb4cfc2832449c6247810869c6997e79b5ea114334ce4784d7d97d75f
+case 146 quorum-1: PASS got=61 want=61 sha256=9c1be2fc7377c776326b06e0d69d1950f5eae516c7db627c2b5d43c9efcd971f
+case 147 quorum-2: PASS got=61 want=61 sha256=5f2db663b39d17506c10c86750217daa048065b13ae7dffc25b22ea62dc8abd9
+case 148 quorum-3: PASS got=3 want=3 sha256=da80dae78d80d12e1bd6704c14740b4ca836cfa86069667bdff5d182e300af42
+case 149 quorum-4: PASS got=1 want=1 sha256=44cb13329150ae3c4165d18c21630d69e9d50b188558d18c91d5042e1d9db6ea
+case 150 quorum-5: PASS got=7 want=7 sha256=3d32a574e0b6b6b2c119d26f441fb061d0d6bacb33d3dd2535eafbff1ff342ed
+case 151 quorum-6: PASS got=6 want=6 sha256=99b0a365c2e3a88d9b5724edf737986d9749abca2918b6ad4a945a2fb60849cb
+case 152 quorum-7: PASS got=24 want=24 sha256=90503b09046ae0bab1d113a19090be74b12dd4f54e2dd0f97b2be1ec20c61153
+case 153 quorum-8: PASS got=5 want=5 sha256=6179e6b8fd0a6b767cb77e250466cd4d7a0062c97054b24b5f73c54b76ac8625
+case 154 quorum-9: PASS got=inf want=inf sha256=4f98443c56a83fe15651cdde0e1681ecec446c7d8c86b18d010774a5f2282697
+case 155 quorum-10: PASS got=67 want=67 sha256=ee6a8090bdecbe904f96b7f0ddee6069864d29cd0a9cc83a98c1ce737e6de88f
+case 156 quorum-11: PASS got=inf want=inf sha256=b151aef7c11cd950a370045ca4df374c4d60ebda073f49ba9351d4a1d8101b1f
+case 157 val-current-0: PASS got=True want=True sha256=a26be839a1f38fb6c5509247e36cbe6a652fd71894537315f008fb68252e4e1b
+case 158 val-current-1: PASS got=False want=False sha256=419d88e716fbb700071595bab3fdf8e3e29db355649054d8e729d1ccd9bb68e9
+case 159 val-current-2: PASS got=True want=True sha256=8974910f627118cdd53b43a3148d1495c7fa85f0ab1e28b5233870a1acaa62fa
+case 160 val-current-3: PASS got=False want=False sha256=af4cf14b6709eed779c1d1a9bb40bd68ce95e0cb089413a93778f8c311d24b14
+case 161 val-current-4: PASS got=True want=True sha256=dc4a8feecfeff8e2a09428e60e3df5ce8f0f51360b1f4b93a0d1a2f5b7ee33ad
+case 162 val-current-5: PASS got=True want=True sha256=fbc7446df2a07a1262f64d810f683ff8ca59b384aa3af9e140fef87bafc7c3c7
+case 163 val-current-6: PASS got=False want=False sha256=9846789089655c0ea9bec013c3a3008a6dd841b59e9ce23d973ad803087261ac
+case 164 val-current-7: PASS got=True want=True sha256=21dc85e63209f219b14e68f085c955b3f6248d02b1da452b491533d97e223695
+case 165 seq-enforcer: PASS got=[True, False, False, True, True, False] want=[True, False, False, True, True, False] sha256=426dee213dd72cfdd114e1ae43155b481b0a47cf70ed421110f6d50befb6fc7d
+case 166 amendment-0: PASS got=(67, False) want=(67, False) sha256=b29c4959ae7b4e0c71fe8275174c67cb12728272d1b8468b5497d162ebf326ed
+case 167 amendment-1: PASS got=(67, True) want=(67, True) sha256=5c47db228b4ef25d8ba720e7eca1b61b6e4f91ed29705075092d888c5e4a172d
+case 168 amendment-2: PASS got=(79, True) want=(79, True) sha256=7ec202c6ab39aa0eea86d187cc3ff78d4337d358beb0487eb08cf369922e17ab
+case 169 amendment-3: PASS got=(79, True) want=(79, True) sha256=16b7cdddc2088dec5afe3e5ad16c2fd8ef91a27451a0f9e437c7ac62b3c0ad11
+case 170 amendment-4: PASS got=(79, False) want=(79, False) sha256=7f0df1a1c5b2b8e532089a76fed8041fd5470d24c71b49c654f855759ad85df2
+case 171 amendment-5: PASS got=(1, True) want=(1, True) sha256=206cbabf1bb6e55426d15d3be46cb25f9395c288b33d3afc858254602b28720e
+case 172 amendment-6: PASS got=(2, False) want=(2, False) sha256=a79a32a017ab6e1a8315a92ac003009804804df52a6d68ca4ddb54bb4ddc7805
+case 173 amendment-7: PASS got=(2, True) want=(2, True) sha256=fa56fdacd31b718685d23b370c78eb71fa71081edf3ad1bba595fd3133caffa6
+case 174 amendment-8: PASS got=(23, True) want=(23, True) sha256=0db1ba0c611428fa048d22ac6991758d522bd68dfc86895dcf0bd09f913b2ec4
+case 175 amendment-9: PASS got=(23, False) want=(23, False) sha256=7f102774f0aaca8bfc11797bfb931bc1984490047e3899f8ad18b3c98cfc6eb7
+case 176 amendment-action-0: PASS got='tfGotMajority' want='tfGotMajority' sha256=fc971f7eaf90c9e566ecb583e5af4adaedb35d5651df084fc0612458a0c6708c
+case 177 amendment-action-1: PASS got='tfLostMajority' want='tfLostMajority' sha256=95b7a38a95465f03fad33b336ef799ea2c65457a09a8a9967ff1f5297938c00a
+case 178 amendment-action-2: PASS got='enable(action=0)' want='enable(action=0)' sha256=ba38f825d668753f651d0ba064cd683303dc7d50c0351396d04f030dee6087ab
+case 179 amendment-action-3: PASS got='holding' want='holding' sha256=97fce4770749be5010ca20d9cfe6349b263260e3ccc715e6295b3f42502a61d6
+case 180 amendment-action-4: PASS got='none' want='none' sha256=7555b8f1b32b6e0def4c925a87fdc9b7c08a4581a6277acf41019493c82c3f89
+case 181 amendment-action-5: PASS got='none' want='none' sha256=65f622426ef3d075aa26e52ac380efaf49f0a492c30d6a7223dba99b04572f6a
+case 182 amendment-action-6: PASS got='holding' want='holding' sha256=117aab6a998019398163ed1dea62bddfb74a1caa49664f152991c7fbfd0cba07
+case 183 fee-vote-0: PASS got=(20, True) want=(20, True) sha256=ee734ceb5f3a21342bdc9d813477b5128a61075cd34a2ee5b1336f3edb24cb36
+case 184 fee-vote-1: PASS got=(10, False) want=(10, False) sha256=d906c7182237dd95303d81cd22b607caaa35cf5952998f3f3e688b672dd96075
+case 185 fee-vote-2: PASS got=(15, True) want=(15, True) sha256=b05b08ce38f56bd366a4a69be24507f8aa55e41074d8b80a5d28e9af8dab23f3
+case 186 fee-vote-3: PASS got=(20, True) want=(20, True) sha256=abde986f22b5f9b43ebc5fcd334c83b6d22f22c3141717328ad5d3aab61d742b
+case 187 fee-vote-4: PASS got=(10, True) want=(10, True) sha256=6c619e55c07c435a5d1420ec3b3027be0cbbd4ec91fe4ce5492fa32ada0218ff
+case 188 fee-vote-5: PASS got=(10, False) want=(10, False) sha256=5b50ef2c36a359c7f7a21605746f932e48b9dad70a0a998d63399fa298674cde
+case 189 fee-vote-6: PASS got=(10, False) want=(10, False) sha256=dcdc55f1929a263400951a68bb5484a79c8305831026ed4f0bff3759f5bbd401
+case 190 fee-vote-7: PASS got=(12, True) want=(12, True) sha256=58762f2ab8649318b38ce7ebe758a807d4587100b2ffee6d578ed9b033a8ba4d
+case 191 fee-vote-8: PASS got=(10, False) want=(10, False) sha256=28fe7759dd06c9a0453d52fe693a4aef182cd8ff3ca8e9d7d5c6d4ac735e3660
+case 192 converge-0: PASS got=50 want=50 sha256=6ff6605bab6e5e08468d134a19c5c196660e4ba6034a6813f933ecf3e4f899cc
+case 193 converge-1: PASS got=50 want=50 sha256=4f355455c85e26469d5319ff1398cea2561a201da87cde03562a6f3f4ae11594
+case 194 converge-2: PASS got=200 want=200 sha256=533b693b66ff1f96fa950504f893d6fd8283fe25ff60c775f7357a0c2437d6d3
+case 195 converge-3: PASS got=85 want=85 sha256=c5aeafc59312f75072d6f8f915453d67187de1a0fecfe658300510874fd8a188
+case 196 converge-4: PASS got=0 want=0 sha256=d7ca56c59bce2823834174f3e742ec27dec5c78d13b8bfebed601a7966f60784
+case 197 proposal-freshness: PASS got=True want=True sha256=1e35a440bc0bb96732bc8e4f7261fe6ec729f52dce949fe9bd13f889a2b65042
+case 198 voting-gate-0: PASS got='fee+amendment' want='fee+amendment' sha256=5e64ff2c7fb24c73ee3dfd7708e91b6ddaf4c397542d8efd874d5a123b4b126c
+case 199 voting-gate-1: PASS got='none' want='none' sha256=3e63fdc4981a510e0b931f3e194abda33a4db5721c6e989d132b770a2fa29948
+case 200 voting-gate-2: PASS got='none' want='none' sha256=0562edb6e4fff2ba9ddf01a5d2f84fb2a712f013637cc020753de10bcc7e11f4
+case 201 voting-gate-3: PASS got='fee+amendment' want='fee+amendment' sha256=6e60c8a04a85fbf5d7e83ba00429b00e64e11f104c93908788cfacd3bc48de24
+case 202 voting-gate-4: PASS got='negativeUNL' want='negativeUNL' sha256=e700043b92bedfeb099fac3af86bdb062090a996e808e1c3db9403fc3cec1689
+case 203 voting-gate-5: PASS got='none' want='none' sha256=4de5595db119ae75285c1a40f8769d40abb9a5b9c3a7f0709561bfffa2e96031
+case 204 voting-gate-6: PASS got='none' want='none' sha256=39d2d1a697274e9b4e7d414b35fc33229d6b4da20ce1e625c892970d43142deb
+case 205 voting-gate-7: PASS got='none' want='none' sha256=a5439a6fe04aa76fffdb2d25cec44c35a9438d63341666c49b27de61e4199e37
+case 206 lifecycle-normal: PASS got=['open', 'establish', 'accepted', 'open'] want=['open', 'establish', 'accepted', 'open'] sha256=6c2d827c783b0509345fd3da57a648fa49ecb78a7797d147b2a551f72706e1d3
+case 207 lifecycle-wrong-ledger: PASS got=['open', 'establish', 'open', 'establish', 'accepted'] want=['open', 'establish', 'open', 'establish', 'accepted'] sha256=f2c5095aff760dc1bff8bf5786a4dd7814ee080401441fc4d414384ea16ae891
+case 208 lifecycle-no-skip: PASS got=['open', 'open', 'establish'] want=['open', 'open', 'establish'] sha256=a485de81733b80d6cf7fa40c4a8524054b224fc35c0bd0b4f11f04f05dbf7aad
+case 209 lifecycle-wrong-ledger-failed: PASS got=['open', 'establish', 'establish', 'accepted'] want=['open', 'establish', 'establish', 'accepted'] sha256=9a3645bcb861a574f90ce479ff7095fa22af6c379168b67bbf018417ce95550f
+case 210 accept-gate-Yes-0: PASS got=True want=True sha256=678480f9d00329057776c9101e88bb6246796e881879c7d6aac4efe1bd064046
+case 211 accept-gate-MovedOn-0: PASS got=True want=True sha256=0a949c935540f65c045375e1dd77c1b384ae663d2c0d033befe2ed4c9710ed68
+case 212 accept-gate-No-99: PASS got=False want=False sha256=766373b64ec1c505a0a4f9365418813b5d50dd3a2511b233113b6990de8d5812
+case 213 accept-gate-Expired-7: PASS got=False want=False sha256=620beec8bf35ee1f5c04c5318a28e2232314d3a157b59b88829ddd6f4700d3f6
+case 214 accept-gate-Expired-8: PASS got=True want=True sha256=93fc881062a26f0a8d47a8537ab039efba2de630efb1d7effdbcb98d692dd67b
+case 215 idle-interval-10: PASS got=20000 want=20000 sha256=98f0eff69e0a864d308020728fdbcf5f2113aea3aa48c2ba01a3a7a09d3d655e
+case 216 idle-interval-30: PASS got=60000 want=60000 sha256=fb6e2647b78dbc9222299d5b442a748b5a67208a272987b4ca1b84234e4263f4
+case 217 idle-interval-120: PASS got=240000 want=240000 sha256=c5e07279dcb85c2c25ef51a774cbc6bf5f3e0ae527e0507a0181fad94a84b30a
+consensus_harness: cases=217 failures=0 distinct_digests=217/217
+consensus_harness: ALL CHECKS PASSED
